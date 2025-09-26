@@ -1,0 +1,2 @@
+### Get Shipment by ID
+GET {{host}}/api/tracking/27763117

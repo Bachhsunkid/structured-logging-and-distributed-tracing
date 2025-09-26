@@ -1,0 +1,15 @@
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\bin\Debug\net8.0\ShippingService.PublicApi.deps.json
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\bin\Debug\net8.0\ShippingService.PublicApi.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\bin\Debug\net8.0\ShippingService.PublicApi.pdb
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\bin\Debug\net8.0\ShippingService.Shared.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\bin\Debug\net8.0\ShippingService.Shared.pdb
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.csproj.AssemblyReference.cache
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.AssemblyInfoInputs.cache
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.AssemblyInfo.cs
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.csproj.CoreCompileInputs.cache
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\Shipping.7BC6B820.Up2Date
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\refint\ShippingService.PublicApi.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ShippingService.PublicApi.pdb
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.PublicApi\obj\Debug\net8.0\ref\ShippingService.PublicApi.dll

@@ -1,0 +1,81 @@
+services:
+  shipping-service:
+    image: shipping-service
+    build:
+      context: .
+      dockerfile: ./ShippingService/Dockerfile
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    restart: always
+    networks:
+      - docker-web
+
+  order-tracking-service:
+    image: order-tracking-service
+    build:
+      context: .
+      dockerfile: ./OrderTrackingService/Dockerfile
+    ports:
+      - "5001:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    restart: always
+    networks:
+      - docker-web
+      
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=admin
+    volumes:
+      - ./docker_data/mongodb:/data/db
+    ports:
+      - "27017:27017"
+    restart: always 
+    networks:
+      - docker-web
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "15672:15672"
+      - "5672:5672"
+    restart: always
+    volumes:
+      - ./docker_data/rabbitmq:/var/lib/rabbitmq
+    networks:
+      - docker-web
+      
+  redis:
+    image: redis:latest
+    container_name: redis
+    ports:
+      - "6379:6379"
+    restart: always
+    volumes:
+      - ./docker_data/redis:/data
+    networks:
+      - docker-web
+
+  seq:
+    image: datalust/seq:2024.3
+    container_name: seq
+    restart: always
+    environment:
+      - ACCEPT_EULA=Y
+    volumes:
+      - ./docker_data/seq:/data
+    ports:
+      - "5341:5341"
+      - "8081:80"
+    networks:
+      - docker-web
+
+networks:
+  docker-web:
+    driver: bridge

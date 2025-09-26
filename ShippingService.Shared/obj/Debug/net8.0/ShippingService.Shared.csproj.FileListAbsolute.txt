@@ -1,0 +1,11 @@
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\bin\Debug\net8.0\ShippingService.Shared.deps.json
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\bin\Debug\net8.0\ShippingService.Shared.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\bin\Debug\net8.0\ShippingService.Shared.pdb
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.AssemblyInfoInputs.cache
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.AssemblyInfo.cs
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.csproj.CoreCompileInputs.cache
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\refint\ShippingService.Shared.dll
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ShippingService.Shared.pdb
+D:\Learning\structured-logging-and-distributed-tracing\ShippingService.Shared\obj\Debug\net8.0\ref\ShippingService.Shared.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "2/5BG1MUpW1bKXuoVU9WdmV+izIuaG3va12Tf7rzhT8=",
+  "Source": "OrderTrackingService",
+  "BasePath": "_content/OrderTrackingService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

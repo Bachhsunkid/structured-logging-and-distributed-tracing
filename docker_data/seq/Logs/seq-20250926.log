@@ -1,0 +1,138 @@
+{"@t":"2025-09-26T09:39:49.8770105Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:39:50.3116732Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:39:50.3514595Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:39:50.3644509Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:39:50.4218097Z","@mt":"Initializing a new metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:39:50.6038206Z","@mt":"Creating default workspace for {UserId}","UserId":"user-admin"}
+{"@t":"2025-09-26T09:39:50.8370022Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:39:50.9265842Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:40:08.9704028Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:40:08.9880149Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:40:09.0800905Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"fecf6e5b-4d80-4c78-aebf-e8c06ead171d","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:40:09.0911780Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:40:09.0982975Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:40:09.9418630Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:40:09.9427884Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:40:10.9393184Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:40:10.9413765Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:40:10.9436156Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:40:10.9494408Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:44:21.5281916Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:44:22.0862607Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:44:22.1679581Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:44:22.1787355Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:44:22.2780633Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:44:22.3253213Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:45:02.0430966Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:45:02.0598450Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:45:02.3950342Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"73149bce-4f32-433f-a706-118b334e62fd","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:45:02.4637934Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:45:02.4666543Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:45:03.3447048Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:45:03.3473871Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:45:04.3402483Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:45:04.3427437Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:45:04.3452895Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:45:04.3523387Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:45:39.6948914Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:45:40.1454668Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:45:40.2239910Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:45:40.2335157Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:45:40.3377371Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:45:40.3864888Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:49:39.9542961Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:49:39.9700372Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:49:40.4733210Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"4e49633d-40d4-46dc-a01b-2fa8044a3d2c","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:49:40.5747793Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:49:40.5796751Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:49:41.4228349Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:49:41.4250554Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:49:42.4213629Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:49:42.4277970Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:49:42.4339419Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:49:42.4419108Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:50:32.0470048Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:50:32.6132453Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:50:32.7122306Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:50:32.7257455Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:50:32.8425609Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:50:32.9016781Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:50:46.9089738Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:50:46.9274469Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:50:46.9578619Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"9c6b964d-f5c6-4c49-82a3-5b9b7fbd8282","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:50:47.0300959Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:50:47.0318610Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:50:47.9144404Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:50:47.9152751Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:50:48.9119424Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:50:48.9135215Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:50:48.9158346Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:50:48.9200868Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:51:35.2671629Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:51:35.6963847Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:51:35.7491160Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:51:35.7604758Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:51:35.8570166Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:51:35.9137951Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:52:06.3605786Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:52:06.3794145Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:52:06.9804738Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"32f02bfb-bd18-4ffe-a8c4-4f507b2f66b1","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:52:06.9832097Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:52:06.9851847Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:52:07.9309929Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:52:07.9366646Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:52:08.9268944Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:52:08.9297727Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:52:08.9336532Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:52:08.9432010Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:52:18.6594351Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:52:19.1365841Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:52:19.4470926Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:52:19.4616524Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:52:19.5963173Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:52:19.6762327Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:52:32.6136219Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:52:32.6351100Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:52:32.7250021Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"f1f94d79-e93e-40e0-b7a7-39e7b8c1e29a","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:52:32.7392486Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:52:32.7421444Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:52:33.6922379Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:52:33.6932977Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:52:34.6897002Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:52:34.6924083Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:52:34.6988724Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:52:34.7040373Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:54:47.5379849Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:54:48.0763880Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:54:48.1466745Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:54:48.1715564Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:54:48.2728244Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:54:48.3212740Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:55:29.5012863Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:55:29.5283424Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:55:30.3875678Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"c62b0b1d-d21f-44e4-ad02-6a7b04d15d73","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:55:30.4358001Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:55:30.4377229Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:55:31.3353537Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:55:31.3369161Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:55:32.3344515Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:55:32.3362009Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:55:32.3389690Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:55:32.3446523Z","@mt":"Server stopped cleanly"}
+{"@t":"2025-09-26T09:56:35.6206817Z","@mt":"Seq {SeqVersion} running on OS {OSCaption}","SeqVersion":"2024.3.14387","OSCaption":"Ubuntu 22.04.5 LTS","SourceContext":"Seq.Server.Features.Diagnostics.EnvironmentInformationWriter"}
+{"@t":"2025-09-26T09:56:36.4398641Z","@mt":"Opening event store at {StreamPath}","StreamPath":"/data/Stream/stream.flare","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:56:36.6148062Z","@mt":"Ingestion enabled","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:56:36.6312632Z","@mt":"Opening metastore {MetastorePath}","MetastorePath":"/data/Documents/metastore.flare","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:56:37.1253093Z","@mt":"Storage subsystem available"}
+{"@t":"2025-09-26T09:56:37.1833488Z","@mt":"Seq listening on {ListenUris}","ListenUris":["http://localhost/","https://localhost/","http://localhost:5341/","https://localhost:45341/"]}
+{"@t":"2025-09-26T09:57:14.6823842Z","@mt":"Termination signal received"}
+{"@t":"2025-09-26T09:57:14.7054296Z","@mt":"Signalling for {Workers} worker task(s) to complete","Workers":1,"SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:57:15.2511585Z","@mt":"Work {WorkDescription} ({WorkId}) observed cancellation and completed","WorkDescription":"Monitor alerts and trigger notifications","WorkId":"873c6cbd-250a-4983-b394-7096fdbe4aa4","SourceContext":"Seq.Engine.Workers.WorkerPool"}
+{"@t":"2025-09-26T09:57:15.3117435Z","@mt":"Stopping {Tasks} scheduled tasks","Tasks":13,"SourceContext":"Seq.Server.Tasks.TaskRunner"}
+{"@t":"2025-09-26T09:57:15.3137269Z","@mt":"Stopping input channel","SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:57:16.1975529Z","@mt":"Shutting down input channel; {AcceptedCount} queued events will be written","AcceptedCount":0,"SourceContext":"Seq.Server.Features.Apps.Inputs.InputChannel"}
+{"@t":"2025-09-26T09:57:16.1985087Z","@mt":"Stopping broadcast channel","SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:57:17.1945353Z","@mt":"Shutting down broadcast channel with {AllowableFlush} flushable event batches (+{Tolerance} tolerance)","AllowableFlush":0,"Tolerance":15,"SourceContext":"Seq.Engine.Broadcast.BroadcastChannel"}
+{"@t":"2025-09-26T09:57:17.1962373Z","@mt":"Closing event store","SourceContext":"Seq.Engine.Cluster.StorageNodeCoordinator"}
+{"@t":"2025-09-26T09:57:17.1980768Z","@mt":"Closing metastore","SourceContext":"Quince.Storage.Native.NativeDocumentStore"}
+{"@t":"2025-09-26T09:57:17.2017440Z","@mt":"Server stopped cleanly"}
